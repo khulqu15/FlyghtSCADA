@@ -1,0 +1,8 @@
+# Only the pages of this repository belong in git. Installers go into releases.
+*.exe
+*.msi
+*.pdb
+*.pem
+*.key
+Mapping*.txt
+.env*
