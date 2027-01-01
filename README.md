@@ -7,7 +7,7 @@
 
 This repository holds the **installers** of Flyght SCADA, one release for each version. It holds no source code.
 
-> **The first version is being prepared.** When it is out, it appears under [Releases](../../releases) and on the [download page](https://flyghtstack.com/download).
+> **The first test version is out: 0.1.0-alpha.1.** Get it from the [download page](https://flyghtstack.com/download) or under [Releases](../../releases). It is for testing only, and has not been tried with real controllers yet.
 
 ## What it does
 
